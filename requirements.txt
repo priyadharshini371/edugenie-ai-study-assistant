@@ -1,7 +1,6 @@
 streamlit
-scikit-learn
-joblib
-pandas
-numpy
-matplotlib
-seaborn
+google-generativeai
+python-dotenv
+requests
+Pillow
+reportlab
